@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Tehatta Government ITI | Industrial Training Institute, Nadia</title>
+  <meta name="description" content="Official-style website demo for Tehatta Government ITI, Nadia, West Bengal. View trades, admission, notices, results, placement, gallery, student corner, and contact details." />
+  <meta name="keywords" content="Tehatta Government ITI, Tehatta Govt ITI, ITI Nadia, COPA, Electrician, Fitter, RACT, Surveyor, Wireman, Electronics Mechanic, Welder Pipe" />
+  <meta name="author" content="Tehatta Government ITI" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Tehatta Government ITI" />
+  <meta property="og:description" content="Industrial Training Institute website demo with trades, admission, notices, results, placement, and student corner." />
+  <meta property="og:type" content="website" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Loader -->
+  <div class="loader" id="loader">
+    <div class="gear">⚙️</div>
+    <p>Tehatta Government ITI</p>
+  </div>
+
+  <!-- Notice Popup -->
+  <div class="notice-popup" id="noticePopup">
+    <div class="notice-popup-card">
+      <button id="closeNoticePopup" aria-label="Close notice">×</button>
+      <span class="notice-badge">Important Notice</span>
+      <h3>Admission Enquiry Open</h3>
+      <p>Students can check available trades, eligibility, and required documents from the Admission section.</p>
+      <a href="#admission" class="btn">View Admission</a>
+    </div>
+  </div>
+
+  <!-- Top Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-content">
+      <div>
+        <span>📍 Tehatta, Nadia, West Bengal - 741160</span>
+        <span>📞 9083254198</span>
+        <span>✉️ tehattaiti@gmail.com</span>
+      </div>
+      <div>
+        <a href="admin.html">Admin Login</a>
+        <button id="languageToggle" class="top-btn">বাংলা</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <nav class="navbar container">
+      <a href="#home" class="logo">
+        <span class="logo-icon">ITI</span>
+        <span>Tehatta Govt.<small>Industrial Training Institute</small></span>
+      </a>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#home" class="nav-link active" data-en="Home" data-bn="হোম">Home</a></li>
+        <li><a href="#about" class="nav-link" data-en="About" data-bn="পরিচিতি">About</a></li>
+        <li><a href="#trades" class="nav-link" data-en="Trades" data-bn="ট্রেড">Trades</a></li>
+        <li><a href="#admission" class="nav-link" data-en="Admission" data-bn="ভর্তি">Admission</a></li>
+        <li><a href="#notices" class="nav-link" data-en="Notices" data-bn="নোটিশ">Notices</a></li>
+        <li><a href="#student" class="nav-link" data-en="Student Corner" data-bn="স্টুডেন্ট কর্নার">Student Corner</a></li>
+        <li><a href="#contact" class="nav-link" data-en="Contact" data-bn="যোগাযোগ">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">🌙</button>
+        <a href="#admission" class="btn btn-small">Apply Now</a>
+        <button class="hamburger" id="hamburger" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero section" id="home">
+      <div class="hero-shapes"></div>
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <p class="eyebrow">Government Industrial Training Institute • Running Under PTP</p>
+          <h1>Tehatta Government ITI</h1>
+          <p class="hero-subtitle">Skill Training • Technical Education • Employment Ready Future</p>
+          <p class="hero-text">
+            A professional industrial training institute website for trades, admission updates,
+            notices, results, placement news, student resources, and official communication.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#trades" class="btn">Explore Trades</a>
+            <a href="#admission" class="btn btn-outline">Admission Info</a>
+            <a href="#notices" class="btn btn-light">Latest Notices</a>
+          </div>
+
+          <div class="hero-info-cards">
+            <div><strong>2016</strong><span>Established</span></div>
+            <div><strong>NCVT</strong><span>Approved</span></div>
+            <div><strong>8+</strong><span>Popular Trades</span></div>
+          </div>
+        </div>
+
+        <div class="hero-card reveal">
+          <div class="institute-card">
+            <div class="card-top">
+              <span>🎓</span>
+              <div>
+                <h3>Institute At A Glance</h3>
+                <p>Tehatta, Nadia, West Bengal</p>
+              </div>
+            </div>
+
+            <div class="quick-list">
+              <p><strong>Institute Code:</strong> GR19000184</p>
+              <p><strong>Affiliation:</strong> NCVT</p>
+              <p><strong>PIN:</strong> 741160</p>
+              <p><strong>Email:</strong> tehattaiti@gmail.com</p>
+              <p><strong>Phone:</strong> 9083254198</p>
+            </div>
+
+            <div class="card-actions">
+              <a href="tel:9083254198" class="btn btn-small">Call Office</a>
+              <a href="#contact" class="btn btn-outline btn-small">Get Direction</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Announcement / Notices -->
+    <section class="notice-strip" id="notices">
+      <div class="container notice-strip-grid">
+        <div class="notice-label">Latest Updates</div>
+        <marquee behavior="scroll" direction="left" onmouseover="this.stop();" onmouseout="this.start();">
+          Admission enquiry is open • Internal assessment result download available • Placement and apprenticeship updates will be published here • Students should check notices regularly
+        </marquee>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section about" id="about">
+      <div class="container about-grid">
+        <div class="about-content reveal">
+          <p class="eyebrow">About Institute</p>
+          <h2>Training Youth for Technical Careers</h2>
+          <p>
+            Tehatta Government ITI is a technical training institute situated in Tehatta,
+            Nadia, West Bengal. The institute focuses on industry-oriented skill development
+            through practical training, workshop learning, and employability-focused education.
+          </p>
+          <p>
+            The institute provides training in popular trades such as Electrician, Fitter,
+            Welder Pipe, RACT, COPA, Surveyor, Wireman, and Electronics Mechanic.
+          </p>
+
+          <div class="about-points">
+            <div><span>🏫</span><strong>Government ITI</strong><p>Technical training institute in Nadia.</p></div>
+            <div><span>🛠️</span><strong>Workshop Based</strong><p>Hands-on training for employable skills.</p></div>
+            <div><span>🎯</span><strong>Career Focused</strong><p>Designed for industrial and technical jobs.</p></div>
+          </div>
+        </div>
+
+        <div class="principal-card reveal">
+          <span class="principal-icon">👨‍🏫</span>
+          <p class="eyebrow">Principal Message</p>
+          <h3>Welcome to Tehatta Government ITI</h3>
+          <p>
+            Our mission is to provide quality technical education and skill training to students,
+            helping them become confident, disciplined, and employment-ready professionals.
+          </p>
+          <a href="#student" class="btn btn-small">Student Resources</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trades -->
+    <section class="section trades" id="trades">
+      <div class="container">
+        <div class="section-title reveal">
+          <p class="eyebrow">Courses Offered</p>
+          <h2>ITI Trades Available</h2>
+          <p>Explore major technical and vocational trades offered at the institute.</p>
+        </div>
+
+        <div class="trade-filter reveal">
+          <button class="trade-btn active" data-filter="all">All Trades</button>
+          <button class="trade-btn" data-filter="1year">1 Year</button>
+          <button class="trade-btn" data-filter="2year">2 Year</button>
+          <button class="trade-btn" data-filter="computer">Computer</button>
+          <button class="trade-btn" data-filter="technical">Technical</button>
+        </div>
+
+        <div class="trades-grid">
+          <article class="trade-card reveal" data-category="1year computer">
+            <div class="trade-icon">💻</div>
+            <h3>COPA</h3>
+            <p>Computer Operator and Programming Assistant. Basic computer, office tools, internet, web, and programming foundation.</p>
+            <ul>
+              <li>Duration: 1 Year</li>
+              <li>Career: Computer Operator, Web Assistant</li>
+              <li>Focus: Computer & Programming</li>
+            </ul>
+          </article>
+
+          <article class="trade-card reveal" data-category="2year technical">
+            <div class="trade-icon">⚡</div>
+            <h3>Electrician</h3>
+            <p>Electrical wiring, machines, safety, installation, repair, and electrical maintenance training.</p>
+            <ul>
+              <li>Duration: 2 Years</li>
+              <li>Career: Electrician, Technician</li>
+              <li>Focus: Electrical Systems</li>
+            </ul>
+          </article>
+
+          <article class="trade-card reveal" data-category="2year technical">
+            <div class="trade-icon">🔧</div>
+            <h3>Fitter</h3>
+            <p>Mechanical fitting, measuring, workshop practice, machine tools, and industrial maintenance skills.</p>
+            <ul>
+              <li>Duration: 2 Years</li>
+              <li>Career: Fitter, Maintenance Technician</li>
+              <li>Focus: Mechanical Workshop</li>
+            </ul>
+          </article>
+
+          <article class="trade-card reveal" data-category="2year technical">
+            <div class="trade-icon">❄️</div>
+            <h3>RACT</h3>
+            <p>Refrigeration and Air Conditioning Technician trade for AC, fridge, cooling system service and maintenance.</p>
+            <ul>
+              <li>Duration: 2 Years</li>
+              <li>Career: AC Technician</li>
+              <li>Focus: Cooling Systems</li>
+            </ul>
+          </article>
+
+          <article class="trade-card reveal" data-category="2year technical">
+            <div class="trade-icon">📐</div>
+            <h3>Surveyor</h3>
+            <p>Land measurement, mapping, surveying tools, construction support, and field survey techniques.</p>
+            <ul>
+              <li>Duration: 2 Years</li>
+              <li>Career: Survey Assistant</li>
+              <li>Focus: Survey & Mapping</li>
+            </ul>
+          </article>
+
+          <article class="trade-card reveal" data-category="2year technical">
+            <div class="trade-icon">🔌</div>
+            <h3>Wireman</h3>
+            <p>Electrical wiring, domestic installation, safety practice, and basic electrical maintenance work.</p>
+            <ul>
+              <li>Duration: 2 Years</li>
+              <li>Career: Wireman, Electrical Helper</li>
+              <li>Focus: Wiring & Installation</li>
+            </ul>
+          </article>
+
+          <article class="trade-card reveal" data-category="2year technical">
+            <div class="trade-icon">📟</div>
+            <h3>Electronics Mechanic</h3>
+            <p>Electronic circuits, components, instruments, troubleshooting, and device repair skills.</p>
+            <ul>
+              <li>Duration: 2 Years</li>
+              <li>Career: Electronics Technician</li>
+              <li>Focus: Electronics Repair</li>
+            </ul>
+          </article>
+
+          <article class="trade-card reveal" data-category="1year technical">
+            <div class="trade-icon">🔥</div>
+            <h3>Welder Pipe</h3>
+            <p>Pipe welding, joining, safety equipment, workshop practicals, and industrial welding techniques.</p>
+            <ul>
+              <li>Duration: 1 Year</li>
+              <li>Career: Welder, Fabrication Helper</li>
+              <li>Focus: Welding Practice</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Admission -->
+    <section class="section admission" id="admission">
+      <div class="container admission-grid">
+        <div class="admission-content reveal">
+          <p class="eyebrow">Admission</p>
+          <h2>Admission Information</h2>
+          <p>
+            Students can use this section to understand eligibility, required documents,
+            admission process, and enquiry support for ITI trade admission.
+          </p>
+
+          <div class="admission-steps">
+            <div><span>1</span><p>Check eligibility and available trade.</p></div>
+            <div><span>2</span><p>Prepare required documents.</p></div>
+            <div><span>3</span><p>Apply through official admission process.</p></div>
+            <div><span>4</span><p>Check merit list and admission notice.</p></div>
+          </div>
+        </div>
+
+        <div class="documents-card reveal">
+          <h3>Required Documents</h3>
+          <ul>
+            <li>Madhyamik admit card / age proof</li>
+            <li>Madhyamik marksheet</li>
+            <li>Aadhaar card</li>
+            <li>Passport-size photo</li>
+            <li>Caste certificate if applicable</li>
+            <li>Residential proof</li>
+            <li>Mobile number and email ID</li>
+          </ul>
+          <a href="#contact" class="btn">Admission Enquiry</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Notice + Result -->
+    <section class="section notice-result">
+      <div class="container notice-result-grid">
+        <div class="panel-card reveal">
+          <div class="panel-title">
+            <h2>Notice Board</h2>
+            <a href="admin.html">Admin Update</a>
+          </div>
+
+          <div class="notice-list" id="publicNoticeList">
+            <div class="notice-item important">
+              <span>Admission</span>
+              <div>
+                <h4>Admission enquiry notice for new session</h4>
+                <p>Published: 29 May 2026</p>
+              </div>
+              <a href="#">View</a>
+            </div>
+            <div class="notice-item">
+              <span>Exam</span>
+              <div>
+                <h4>Internal assessment schedule update</h4>
+                <p>Published: 25 May 2026</p>
+              </div>
+              <a href="#">View</a>
+            </div>
+            <div class="notice-item">
+              <span>Placement</span>
+              <div>
+                <h4>Apprenticeship registration information</h4>
+                <p>Published: 20 May 2026</p>
+              </div>
+              <a href="#">View</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel-card reveal" id="results">
+          <div class="panel-title">
+            <h2>Results & Downloads</h2>
+            <a href="#student">Student Corner</a>
+          </div>
+
+          <div class="download-list">
+            <a href="#" download><span>📄</span>COPA Internal Assessment Result</a>
+            <a href="#" download><span>📄</span>Electrician Internal Assessment Result</a>
+            <a href="#" download><span>📄</span>Fitter Internal Assessment Result</a>
+            <a href="#" download><span>📄</span>Exam Routine PDF</a>
+            <a href="#" download><span>📄</span>Admission Merit List PDF</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Student Corner -->
+    <section class="section student" id="student">
+      <div class="container">
+        <div class="section-title reveal">
+          <p class="eyebrow">Student Corner</p>
+          <h2>Useful Resources for Students</h2>
+          <p>Study materials, syllabus, forms, notices, routines, and important links.</p>
+        </div>
+
+        <div class="student-grid">
+          <a href="#" class="student-card reveal"><span>📚</span><h3>Syllabus Download</h3><p>Trade-wise syllabus PDF.</p></a>
+          <a href="#" class="student-card reveal"><span>🗓️</span><h3>Exam Routine</h3><p>Latest exam schedule.</p></a>
+          <a href="#" class="student-card reveal"><span>📝</span><h3>Assignments</h3><p>Trade-wise assignment uploads.</p></a>
+          <a href="#" class="student-card reveal"><span>💰</span><h3>Scholarship</h3><p>Scholarship notice and links.</p></a>
+          <a href="#" class="student-card reveal"><span>📥</span><h3>Forms</h3><p>Important student forms.</p></a>
+          <a href="#" class="student-card reveal"><span>🌐</span><h3>E-Learning</h3><p>Online learning resources.</p></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Infrastructure -->
+    <section class="section infrastructure">
+      <div class="container">
+        <div class="section-title reveal">
+          <p class="eyebrow">Infrastructure</p>
+          <h2>Labs, Workshops & Facilities</h2>
+          <p>Practical learning spaces for technical training and skill development.</p>
+        </div>
+
+        <div class="facility-grid">
+          <div class="facility-card reveal"><span>💻</span><h3>Computer Lab</h3><p>COPA training, office tools, programming basics, and internet practice.</p></div>
+          <div class="facility-card reveal"><span>⚙️</span><h3>Fitter Workshop</h3><p>Workshop tools, measuring, fitting, and mechanical practicals.</p></div>
+          <div class="facility-card reveal"><span>⚡</span><h3>Electrical Workshop</h3><p>Electrical wiring, machines, safety, and installation practice.</p></div>
+          <div class="facility-card reveal"><span>❄️</span><h3>RACT Lab</h3><p>Refrigeration and air-conditioning equipment practical training.</p></div>
+          <div class="facility-card reveal"><span>📟</span><h3>Electronics Lab</h3><p>Electronic components, circuits, testing, and troubleshooting.</p></div>
+          <div class="facility-card reveal"><span>📖</span><h3>Library & Classroom</h3><p>Study support, theory classes, and student learning resources.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Placement + Committees -->
+    <section class="section placement" id="placement">
+      <div class="container placement-grid">
+        <div class="placement-card reveal">
+          <p class="eyebrow">Placement Cell</p>
+          <h2>Career & Apprenticeship Support</h2>
+          <p>
+            The placement section can publish company visit updates, apprenticeship
+            notices, job fair information, selected student lists, and career guidance.
+          </p>
+          <div class="placement-actions">
+            <a href="#notices" class="btn">Placement Notices</a>
+            <a href="#contact" class="btn btn-outline">Contact Placement Cell</a>
+          </div>
+        </div>
+
+        <div class="committee-card reveal">
+          <h2>Our Committees</h2>
+          <div class="committee-list">
+            <p>Student Welfare Committee</p>
+            <p>Internal Complaint Committee</p>
+            <p>Anti Ragging Committee</p>
+            <p>Grievance Redressal Committee</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery & Events -->
+    <section class="section gallery" id="gallery">
+      <div class="container">
+        <div class="section-title reveal">
+          <p class="eyebrow">Gallery & Events</p>
+          <h2>Campus Activities</h2>
+          <p>Replace demo cards with real institute photos and event images.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <div class="gallery-item reveal campus">Campus</div>
+          <div class="gallery-item reveal workshop">Workshop</div>
+          <div class="gallery-item reveal lab">Computer Lab</div>
+          <div class="gallery-item reveal event">Event</div>
+          <div class="gallery-item reveal placement-img">Placement</div>
+          <div class="gallery-item reveal sports">Sports</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info reveal">
+          <p class="eyebrow">Contact</p>
+          <h2>Contact Tehatta Government ITI</h2>
+          <p>Use the contact details below for admission, notice, trade, and official enquiry.</p>
+
+          <div class="contact-cards">
+            <div><span>📍</span><h3>Address</h3><p>Tehatta, Dist.- Nadia, West Bengal, PIN - 741160</p></div>
+            <div><span>📞</span><h3>Phone</h3><p><a href="tel:9083254198">9083254198</a></p></div>
+            <div><span>✉️</span><h3>Email</h3><p><a href="mailto:tehattaiti@gmail.com">tehattaiti@gmail.com</a></p></div>
+            <div><span>🛣️</span><h3>How to Reach</h3><p>Via Krishnanagar and Katwa</p></div>
+          </div>
+        </div>
+
+        <div class="enquiry-box reveal">
+          <form id="enquiryForm">
+            <h3>Admission / General Enquiry</h3>
+            <div class="form-group">
+              <label for="studentName">Student Name *</label>
+              <input type="text" id="studentName" placeholder="Enter your name" required>
+            </div>
+            <div class="form-group">
+              <label for="studentPhone">Phone Number *</label>
+              <input type="tel" id="studentPhone" placeholder="Enter phone number" required>
+            </div>
+            <div class="form-group">
+              <label for="tradeInterest">Trade Interest</label>
+              <select id="tradeInterest">
+                <option>COPA</option>
+                <option>Electrician</option>
+                <option>Fitter</option>
+                <option>RACT</option>
+                <option>Surveyor</option>
+                <option>Wireman</option>
+                <option>Electronics Mechanic</option>
+                <option>Welder Pipe</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="studentMessage">Message *</label>
+              <textarea id="studentMessage" rows="4" placeholder="Write your enquiry..." required></textarea>
+            </div>
+            <button class="btn" type="submit">Submit Enquiry</button>
+          </form>
+
+          <div class="map-box">
+            <iframe title="Tehatta Location Map" src="https://www.google.com/maps?q=Tehatta%20Nadia%20West%20Bengal%20741160&output=embed" loading="lazy"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#home" class="logo footer-logo">
+          <span class="logo-icon">ITI</span>
+          <span>Tehatta Govt.<small>Industrial Training Institute</small></span>
+        </a>
+        <p>Skill development and technical training institute website demo for students, staff, and public information.</p>
+      </div>
+
+      <div>
+        <h3>Quick Links</h3>
+        <a href="#about">About Institute</a>
+        <a href="#trades">Trades Offered</a>
+        <a href="#admission">Admission</a>
+        <a href="#notices">Notices</a>
+        <a href="#student">Student Corner</a>
+      </div>
+
+      <div>
+        <h3>Important</h3>
+        <a href="#results">Results</a>
+        <a href="#placement">Placement</a>
+        <a href="#gallery">Gallery</a>
+        <a href="admin.html">Admin Login</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div>
+        <h3>Contact</h3>
+        <p>Tehatta, Nadia, West Bengal</p>
+        <p>PIN: 741160</p>
+        <p>Phone: 9083254198</p>
+        <p>Email: tehattaiti@gmail.com</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 Tehatta Government ITI. Website Demo Project.</p>
+      <p>Designed with HTML, CSS & JavaScript</p>
+    </div>
+  </footer>
+
+  <!-- Floating Buttons -->
+  <a href="tel:9083254198" class="float-call" aria-label="Call Institute">📞</a>
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
